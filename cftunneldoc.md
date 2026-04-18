@@ -5,12 +5,12 @@ This document explains how to install and configure **Cloudflare Tunnel (cloudfl
 Example architecture:
 
 ```
-api.yogawithdoctor.com        → localhost:5000
-media.yogawithdoctor.com      → localhost:5002
-notification.yogawithdoctor.com → localhost:5005
-payment.yogawithdoctor.com    → localhost:5006
-community.yogawithdoctor.com  → localhost:5007
-admin.yogawithdoctor.com      → localhost:5173
+api.thesakib.dev        → localhost:5000
+media.thesakib.dev      → localhost:5002
+notification.thesakib.dev → localhost:5005
+payment.thesakib.dev    → localhost:5006
+community.thesakib.dev  → localhost:5007
+admin.thesakib.dev      → localhost:5173
 ```
 
 ---
@@ -144,12 +144,12 @@ Example commands:
 ## Linux
 
 ```bash
-cloudflared tunnel route dns ywd-dev api.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev media.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev notification.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev payment.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev community.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev admin.yogawithdoctor.com
+cloudflared tunnel route dns ywd-dev api.thesakib.dev
+cloudflared tunnel route dns ywd-dev media.thesakib.dev
+cloudflared tunnel route dns ywd-dev notification.thesakib.dev
+cloudflared tunnel route dns ywd-dev payment.thesakib.dev
+cloudflared tunnel route dns ywd-dev community.thesakib.dev
+cloudflared tunnel route dns ywd-dev admin.thesakib.dev
 ```
 
 ## Windows
@@ -157,12 +157,12 @@ cloudflared tunnel route dns ywd-dev admin.yogawithdoctor.com
 Same commands:
 
 ```powershell
-cloudflared tunnel route dns ywd-dev api.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev media.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev notification.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev payment.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev community.yogawithdoctor.com
-cloudflared tunnel route dns ywd-dev admin.yogawithdoctor.com
+cloudflared tunnel route dns ywd-dev api.thesakib.dev
+cloudflared tunnel route dns ywd-dev media.thesakib.dev
+cloudflared tunnel route dns ywd-dev notification.thesakib.dev
+cloudflared tunnel route dns ywd-dev payment.thesakib.dev
+cloudflared tunnel route dns ywd-dev community.thesakib.dev
+cloudflared tunnel route dns ywd-dev admin.thesakib.dev
 ```
 
 Cloudflare will automatically create **CNAME records**.
@@ -194,22 +194,22 @@ tunnel: ywd-dev
 credentials-file: /home/username/.cloudflared/<TUNNEL-ID>.json
 
 ingress:
-  - hostname: api.yogawithdoctor.com
+  - hostname: api.thesakib.dev
     service: http://localhost:5000
 
-  - hostname: media.yogawithdoctor.com
+  - hostname: media.thesakib.dev
     service: http://localhost:5002
 
-  - hostname: notification.yogawithdoctor.com
+  - hostname: notification.thesakib.dev
     service: http://localhost:5005
 
-  - hostname: payment.yogawithdoctor.com
+  - hostname: payment.thesakib.dev
     service: http://localhost:5006
 
-  - hostname: community.yogawithdoctor.com
+  - hostname: community.thesakib.dev
     service: http://localhost:5007
 
-  - hostname: admin.yogawithdoctor.com
+  - hostname: admin.thesakib.dev
     service: http://localhost:5173
 
   - service: http_status:404
@@ -242,7 +242,7 @@ cloudflared tunnel run ywd-dev
 Test in browser:
 
 ```
-https://api.yogawithdoctor.com
+https://api.thesakib.dev
 ```
 
 ---
@@ -306,7 +306,7 @@ cloudflared tunnel info ywd-dev
 Delete DNS route:
 
 ```bash
-cloudflared tunnel route dns delete api.yogawithdoctor.com
+cloudflared tunnel route dns delete api.thesakib.dev
 ```
 
 Stop tunnel:
@@ -350,12 +350,12 @@ Local Machine
 # Recommended Subdomain Structure
 
 ```
-api.yogawithdoctor.com
-media.yogawithdoctor.com
-notification.yogawithdoctor.com
-payment.yogawithdoctor.com
-community.yogawithdoctor.com
-admin.yogawithdoctor.com
+api.thesakib.dev
+media.thesakib.dev
+notification.thesakib.dev
+payment.thesakib.dev
+community.thesakib.dev
+admin.thesakib.dev
 ```
 
 ---
