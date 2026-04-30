@@ -150,6 +150,8 @@ cloudflared tunnel route dns ywd-dev notification.thesakib.dev
 cloudflared tunnel route dns ywd-dev payment.thesakib.dev
 cloudflared tunnel route dns ywd-dev community.thesakib.dev
 cloudflared tunnel route dns ywd-dev admin.thesakib.dev
+cloudflared tunnel route dns ywd-dev web.thesakib.dev
+cloudflared tunnel route dns ywd-dev website.thesakib.dev
 ```
 
 ## Windows
@@ -163,6 +165,8 @@ cloudflared tunnel route dns ywd-dev notification.thesakib.dev
 cloudflared tunnel route dns ywd-dev payment.thesakib.dev
 cloudflared tunnel route dns ywd-dev community.thesakib.dev
 cloudflared tunnel route dns ywd-dev admin.thesakib.dev
+cloudflared tunnel route dns ywd-dev web.thesakib.dev
+cloudflared tunnel route dns ywd-dev website.thesakib.dev
 ```
 
 Cloudflare will automatically create **CNAME records**.
